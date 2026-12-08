@@ -1,16 +1,17 @@
-## Hi there 👋
+hello
 
-<!--
-**ThatOneGuy2013/ThatOneGuy2013** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+i'm daniel (aka freezer.wtf)
+a random developer
 
-Here are some ideas to get you started:
+🧠 about me
+💻 developer — python, C##, Moddeling, Graphics designer, Texture Designer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🏢 where i work
+👑 founder @ Freezer.wtf https://freezer.wtf/
+
+💻 what i'm working on
+⚒️ FoundationVR https://discord.gg/freezerwtf
+
+📬 contact
+💬 discord: freezer.wtf
+📧 email: daniel@freezer.wtf
